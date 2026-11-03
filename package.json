@@ -7,7 +7,7 @@
     "node": "18.x"
   },
   "scripts": {
-    "start": "nodemon ./app.js"
+    "start": "node init && nodemon ./app.js"
   },
   "dependencies": {
     "bcrypt": "^5.1.0",
